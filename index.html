@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Парикмахерская «Альфа» в Бишкеке — стрижки, окрашивание, барбер</title>
+<meta name="description" content="Парикмахерская «Альфа» в Бишкеке: стрижки от 400 сом, окрашивание, барбер, маникюр. Чуй 154, ежедневно 9:00–21:00. Запись в WhatsApp за 30 секунд.">
+
+<!-- ДЕМО: убрать при запуске с реальными данными, вместе с баннером демо.
+     Пока данные условные — запрещаем индексацию, чтобы не засорять поиск фейковым бизнесом. -->
+<meta name="robots" content="noindex">
+
+<link rel="canonical" href="https://nurlancurs.github.io/alfa-salon/">
+
+<!-- Open Graph: как сайт выглядит при пересылке в WhatsApp/Telegram -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Парикмахерская «Альфа»">
+<meta property="og:title" content="Парикмахерская «Альфа» в Бишкеке — стрижки, окрашивание, барбер">
+<meta property="og:description" content="Стрижки от 400 сом, окрашивание, барбер и маникюр в одном месте. Чуй 154, ежедневно 9:00–21:00. Запись в WhatsApp за 30 секунд.">
+<meta property="og:url" content="https://nurlancurs.github.io/alfa-salon/">
+<meta property="og:image" content="https://nurlancurs.github.io/alfa-salon/og-image.png">
+
+<!-- Twitter card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Парикмахерская «Альфа» в Бишкеке — стрижки, окрашивание, барбер">
+<meta name="twitter:description" content="Стрижки от 400 сом, окрашивание, барбер и маникюр. Чуй 154, ежедневно 9:00–21:00. Запись в WhatsApp за 30 секунд.">
+<meta name="twitter:image" content="https://nurlancurs.github.io/alfa-salon/og-image.png">
+
+<!-- JSON-LD LocalBusiness (HairSalon). ВНИМАНИЕ: адрес, телефон и почта — ЗАГЛУШКИ для демо.
+     При реальном запуске заменить на настоящие NAP (те же, что в Google Business Profile и 2ГИС). -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Парикмахерская «Альфа»",
+  "description": "Парикмахерская в Бишкеке: женский зал, барбер и ногтевой сервис. Стрижки, окрашивание, маникюр.",
+  "url": "https://nurlancurs.github.io/alfa-salon/",
+  "telephone": "+996700123456",
+  "email": "hello@alfa.kg",
+  "image": "https://nurlancurs.github.io/alfa-salon/og-image.png",
+  "priceRange": "400–3500 сом",
+  "currenciesAccepted": "KGS",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Чуй, 154",
+    "addressLocality": "Бишкек",
+    "addressCountry": "KG"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 42.875,
+    "longitude": 74.595
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "09:00",
+    "closes": "21:00"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+<style>
+:root{
+  --bg:#fff8f0;
+  --cream:#fff3e6;
+  --peach:#ffd9a8;
+  --orange:#ff8a3d;
+  --orange-dark:#f2680f;
+  --orange-text:#b04800; /* тот же оранжевый, но с контрастом ≥4.5:1 на светлых фонах — для текста */
+  --rose:#ff6f61;
+  --berry:#c14b6e;
+  --ink:#3a2b22;
+  --muted:#6d5a4c;
+  --white:#ffffff;
+  --shadow:0 18px 40px rgba(242,104,15,.16);
+  --radius:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{
+  font-family:'Manrope',system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+h1,h2,h3,.brand{font-family:'Unbounded',sans-serif;line-height:1.15}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+.eyebrow{
+  display:inline-block;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  font-size:.74rem;color:var(--orange-text);background:var(--cream);
+  padding:7px 16px;border-radius:50px;margin-bottom:18px;
+}
+.sec-title{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:800;margin-bottom:14px}
+.sec-sub{color:var(--muted);font-size:1.05rem;max-width:560px;margin-bottom:48px}
+.center{text-align:center}
+.center .sec-sub{margin-left:auto;margin-right:auto}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;cursor:pointer;border:none;
+  font-family:'Manrope';font-weight:700;font-size:1rem;padding:15px 30px;
+  border-radius:50px;text-decoration:none;transition:transform .2s,box-shadow .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--orange),var(--rose));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 22px 48px rgba(242,104,15,.3)}
+.btn-ghost{background:#fff;color:var(--ink);border:2px solid var(--peach)}
+.btn-ghost:hover{background:var(--cream);transform:translateY(-3px)}
+
+/* DEMO NOTE */
+.demo-note{background:var(--ink);color:#f4e8dc;text-align:center;font-size:.8rem;padding:7px 14px}
+.demo-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(16px);background:var(--ink);color:#f4e8dc;padding:12px 20px;border-radius:14px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;max-width:90vw;text-align:center}
+.demo-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:60;background:rgba(255,248,240,.82);backdrop-filter:blur(12px);border-bottom:1px solid #ffe6cc}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;max-width:1140px;margin:0 auto}
+.brand{font-size:1.5rem;font-weight:800;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand .dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--orange),var(--rose),var(--berry),var(--orange));background-size:300% 300%;box-shadow:0 0 0 5px rgba(255,138,61,.18);animation:logoFlow 6s ease-in-out infinite, logoPulse 2.8s ease-in-out infinite}
+@keyframes logoFlow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes logoPulse{0%,100%{box-shadow:0 0 0 4px rgba(255,138,61,.14)}50%{box-shadow:0 0 0 8px rgba(255,138,61,.05)}}
+.brand:hover .dot{animation-duration:2.2s,1.1s}
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.96rem;transition:color .2s}
+.nav-links a:hover{color:var(--orange-dark)}
+.nav-links .btn{padding:11px 22px;font-size:.92rem}
+.burger{display:none;background:none;border:none;font-size:1.7rem;cursor:pointer;color:var(--ink);padding:9px 12px}
+
+/* HERO */
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4rem);font-weight:800;margin-bottom:22px}
+.hero h1 .hl{background:linear-gradient(135deg,var(--orange),var(--berry));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{font-size:1.18rem;color:var(--muted);max-width:480px;margin-bottom:32px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:34px;margin-top:44px}
+.hero-stats .num{font-family:'Unbounded';font-size:1.9rem;font-weight:700;color:var(--orange-text)}
+.hero-stats .lbl{font-size:.86rem;color:var(--muted)}
+.hero-visual{position:relative;height:440px}
+.blob{position:absolute;inset:0;background:linear-gradient(140deg,var(--peach),var(--rose));border-radius:46% 54% 60% 40%/48% 42% 58% 52%;filter:blur(2px);opacity:.5;animation:morph 9s ease-in-out infinite}
+@keyframes morph{0%,100%{border-radius:46% 54% 60% 40%/48% 42% 58% 52%}50%{border-radius:60% 40% 44% 56%/56% 60% 40% 44%}}
+.hero-card{position:absolute;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 22px}
+.hero-card.c1{top:24px;left:0;display:flex;align-items:center;gap:12px}
+.hero-card.c2{bottom:30px;right:0}
+.hero-card.c3{top:46%;right:-6px;display:flex;align-items:center;gap:12px}
+.emoji-big{font-size:2.6rem}
+.hero-card .t{font-weight:700}
+.hero-card .s{font-size:.82rem;color:var(--muted)}
+.ring{width:160px;height:160px;border-radius:50%;background:conic-gradient(var(--orange),var(--rose),var(--berry),var(--orange));position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
+.ring .inner{width:128px;height:128px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring .inner .e{font-size:2.4rem}
+.ring .inner .x{font-size:.78rem;color:var(--muted);font-weight:600}
+
+/* SERVICES */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc-card{background:#fff;border-radius:var(--radius);padding:30px 26px;box-shadow:0 10px 30px rgba(58,43,34,.06);border:1px solid #fff0df;transition:transform .25s,box-shadow .25s}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.svc-card .ic{width:56px;height:56px;border-radius:16px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:1.7rem;margin-bottom:18px}
+.svc-card h3{font-size:1.18rem;margin-bottom:16px}
+.price-row{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-bottom:1px dashed #ffe2c2}
+.price-row:last-child{border-bottom:none}
+.price-row .nm{color:var(--ink);font-weight:500}
+.price-row .pr{font-weight:700;color:var(--orange-text);white-space:nowrap}
+
+/* MASTERS */
+.masters{background:linear-gradient(180deg,#fff3e6,#fff8f0)}
+.m-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.m-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 30px rgba(58,43,34,.06);text-align:center;padding-bottom:24px;transition:transform .25s}
+.m-card:hover{transform:translateY(-6px)}
+.m-photo{height:150px;background:linear-gradient(135deg,var(--peach),var(--rose));display:flex;align-items:flex-end;justify-content:center;position:relative}
+.m-ava{width:96px;height:96px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:3rem;position:absolute;bottom:-40px;box-shadow:0 8px 20px rgba(0,0,0,.12);border:4px solid #fff}
+.m-card h3{margin-top:54px;font-size:1.18rem}
+.m-card .role{color:var(--orange-text);font-weight:600;font-size:.92rem;margin-bottom:8px}
+.m-card .exp{color:var(--muted);font-size:.88rem}
+.about-text{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-bottom:60px}
+.about-text p{color:var(--muted);font-size:1.05rem;margin-bottom:14px}
+.about-visual{background:linear-gradient(135deg,var(--orange),var(--berry));border-radius:var(--radius);padding:40px;color:#fff;box-shadow:var(--shadow)}
+.about-visual h3{font-size:1.6rem;margin-bottom:14px}
+.about-visual .feat{display:flex;align-items:center;gap:12px;margin-top:14px;font-weight:500}
+.about-visual .feat .ck{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+
+/* BOOKING */
+.booking{background:linear-gradient(135deg,#ff8a3d12,#ff6f6112)}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start}
+.book-form{background:#fff;border-radius:var(--radius);padding:34px;box-shadow:var(--shadow)}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:600;font-size:.92rem;margin-bottom:7px}
+.field input,.field select,.field textarea{
+  width:100%;padding:13px 16px;border:2px solid #ffe2c2;border-radius:14px;
+  font-family:'Manrope';font-size:1rem;background:var(--bg);color:var(--ink);transition:border-color .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--orange)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.book-info{padding-top:6px}
+.book-info .why{display:flex;gap:14px;margin-bottom:22px}
+.book-info .why .ic{width:46px;height:46px;border-radius:14px;background:#fff;box-shadow:0 6px 16px rgba(58,43,34,.08);display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.book-info .why h4{font-size:1.05rem}
+.book-info .why p{color:var(--muted);font-size:.92rem}
+.form-msg{margin-top:14px;padding:13px 16px;border-radius:12px;background:#e9f9ee;color:#1f7a44;font-weight:600;display:none}
+
+/* PAYMENT QR */
+.pay-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr}
+.pay-left{padding:46px}
+.pay-left h2{font-size:2rem;margin-bottom:14px}
+.pay-left p{color:var(--muted);margin-bottom:22px}
+.pay-steps{list-style:none}
+.pay-steps li{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
+.pay-steps .n{width:30px;height:30px;border-radius:50%;background:var(--cream);color:var(--orange-dark);font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Unbounded'}
+.pay-right{background:linear-gradient(140deg,var(--orange),var(--berry));display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px;color:#fff;text-align:center}
+.qr-box{background:#fff;padding:18px;border-radius:18px;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.qr-box canvas,.qr-box img{display:block;border-radius:6px}
+.pay-right .amt{font-family:'Unbounded';font-size:1.5rem;margin-top:18px;font-weight:700}
+.pay-right .note{font-size:.86rem;margin-top:6px}
+
+/* CONTACTS */
+.contacts{background:var(--cream)}
+.cont-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:stretch}
+.cont-info{background:#fff;border-radius:var(--radius);padding:34px;box-shadow:0 10px 30px rgba(58,43,34,.06)}
+.cont-item{display:flex;gap:14px;align-items:flex-start;margin-bottom:22px}
+.cont-item .ic{width:46px;height:46px;border-radius:14px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.cont-item .lbl{font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.cont-item .val{font-weight:700;font-size:1.05rem}
+.cont-item a{color:var(--ink);text-decoration:none}
+.cont-item a:hover{color:var(--orange-dark)}
+.socials{display:flex;gap:12px;margin-top:8px}
+.socials a{width:44px;height:44px;border-radius:12px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:1.2rem;text-decoration:none;transition:transform .2s,background .2s}
+.socials a:hover{transform:translateY(-3px);background:var(--peach)}
+.map-wrap{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:380px}
+.map-wrap iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+/* FOOTER */
+footer{background:var(--ink);color:#fff;padding:46px 0 30px}
+.foot-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:center}
+footer .brand{color:#fff}
+footer .copy{color:#b8a596;font-size:.9rem}
+.to-top{position:fixed;bottom:24px;right:24px;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--orange),var(--rose));color:#fff;border:none;font-size:1.3rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+
+/* HEADER PHONE */
+.nav-phone{display:flex;align-items:center;gap:7px;font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav-phone:hover{color:var(--orange-dark)}
+.nav-phone .ph-ic{font-size:1.05rem}
+
+/* HERO OFFER BADGE */
+.offer-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px dashed var(--orange);color:var(--orange-text);font-weight:700;font-size:.92rem;padding:9px 16px;border-radius:50px;margin-top:18px}
+.offer-badge .gift{font-size:1.1rem}
+
+/* REVIEWS */
+.reviews{background:#fff}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.rev-card{background:var(--bg);border:1px solid #fff0df;border-radius:var(--radius);padding:28px 26px;box-shadow:0 10px 30px rgba(58,43,34,.06);display:flex;flex-direction:column}
+.rev-stars{color:#ffb020;font-size:1.05rem;letter-spacing:2px;margin-bottom:12px}
+.rev-text{color:var(--ink);font-size:1rem;flex:1;margin-bottom:18px}
+.rev-author{display:flex;align-items:center;gap:12px}
+.rev-ava{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--peach),var(--rose));display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-family:'Unbounded';flex-shrink:0}
+.rev-name{font-weight:700;font-size:.96rem}
+.rev-meta{font-size:.82rem;color:var(--muted)}
+
+/* FLOATING ACTION BUTTONS */
+.fab{position:fixed;right:24px;z-index:60;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:var(--shadow);transition:transform .2s;color:#fff}
+.fab:hover{transform:translateY(-4px)}
+.fab-wa{bottom:90px;background:#25d366}
+.fab-call{bottom:152px;background:linear-gradient(135deg,var(--orange),var(--rose))}
+@media(max-width:560px){.fab-wa{bottom:84px}.fab-call{bottom:146px}}
+
+@media(max-width:880px){
+  .hero-grid,.about-text,.book-grid,.cont-grid,.pay-card{grid-template-columns:1fr}
+  .svc-grid,.m-grid,.rev-grid{grid-template-columns:1fr 1fr}
+  .hero-visual{height:340px;order:-1}
+  .nav-links{position:fixed;top:64px;right:0;flex-direction:column;background:#fff;width:240px;height:calc(100vh - 64px);padding:26px;gap:20px;align-items:flex-start;box-shadow:-10px 0 30px rgba(0,0,0,.1);transform:translateX(110%);visibility:hidden;transition:transform .3s,visibility 0s .3s}
+  .nav-links.open{transform:translateX(0);visibility:visible;transition:transform .3s}
+  .nav-links a{padding:10px 0}
+  .burger{display:block}
+}
+@media(max-width:560px){
+  .svc-grid,.m-grid,.rev-grid,.row2{grid-template-columns:1fr}
+  section{padding:60px 0}
+  .hero-stats{gap:22px}
+  .pay-left,.cont-info,.book-form{padding:26px}
+  .pay-left h2{font-size:1.5rem}
+  .pay-card>*{min-width:0}
+}
+/* Скрытая до фокуса ссылка «к содержимому» — для клавиатуры и скринридеров */
+.skip-link{position:absolute;left:-9999px;top:0;z-index:200;background:var(--ink);color:#fff;padding:10px 18px;border-radius:0 0 12px 0;font-weight:600}
+.skip-link:focus{left:0}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .brand .dot,.blob{animation:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<div class="demo-note">Демо-сайт: пример лендинга для салона красоты. Цены, контакты, мастера и отзывы — условные.</div>
+
+<header>
+  <nav class="nav">
+    <a href="#" class="brand"><span class="dot"></span>Альфа</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#services">Услуги</a>
+      <a href="#masters">Мастера</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#booking">Запись</a>
+      <a href="#pay">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="tel:+996700123456" class="nav-phone"><span class="ph-ic" aria-hidden="true">📞</span>+996 700 123-456</a>
+      <a href="#booking" class="btn btn-primary">Записаться</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+  </nav>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Парикмахерская в центре Бишкека</span>
+      <h1>Стрижка, цвет и борода в <span class="hl">«Альфа»</span> — запись за 30 секунд</h1>
+      <p>Женский зал, барбер и ногтевой сервис в одном месте. Цену узнаете до начала работы — без «доплат по факту». Напишите в WhatsApp — ответим за 15 минут.</p>
+      <div class="hero-cta">
+        <a href="https://wa.me/996700123456?text=Здравствуйте!%20Хочу%20записаться%20в%20«Альфа».%20Услуга:%20___,%20удобный%20день:%20___" target="_blank" rel="noopener" class="btn btn-primary">Записаться в WhatsApp</a>
+        <a href="#services" class="btn btn-ghost">Смотреть цены</a>
+      </div>
+      <div class="offer-badge"><span class="gift" aria-hidden="true">🎁</span> −20% на первый визит при онлайн-записи</div>
+      <div class="hero-stats">
+        <div><div class="num">12+</div><div class="lbl">лет на рынке</div></div>
+        <div><div class="num">8</div><div class="lbl">мастеров</div></div>
+        <div><div class="num">4.9★</div><div class="lbl">рейтинг гостей</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="blob"></div>
+      <div class="ring"><div class="inner"><span class="e" aria-hidden="true">💇‍♀️</span><span class="x">стиль &amp; забота</span></div></div>
+      <div class="hero-card c1"><span class="emoji-big" aria-hidden="true">✂️</span><div><div class="t">Мастер за работой</div><div class="s">каждый день 9:00–21:00</div></div></div>
+      <div class="hero-card c2"><div class="t">от 500 сом</div><div class="s">женская стрижка</div></div>
+      <div class="hero-card c3"><span class="emoji-big" aria-hidden="true">⭐</span><div><div class="t">4.9 / 5</div><div class="s">320+ отзывов</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Цены в сомах</span>
+      <h2 class="sec-title">Услуги и цены — без сюрпризов</h2>
+      <p class="sec-sub">Указана цена «от». Точную стоимость мастер назовёт до начала работы — она зависит от длины волос и сложности.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="ic" aria-hidden="true">✂️</div>
+        <h3>Стрижки</h3>
+        <div class="price-row"><span class="nm">Женская стрижка</span><span class="pr">от 500 сом</span></div>
+        <div class="price-row"><span class="nm">Мужская стрижка</span><span class="pr">от 400 сом</span></div>
+        <div class="price-row"><span class="nm">Детская стрижка</span><span class="pr">от 300 сом</span></div>
+        <div class="price-row"><span class="nm">Стрижка чёлки / коррекция</span><span class="pr">200 сом</span></div>
+      </div>
+      <div class="svc-card">
+        <div class="ic" aria-hidden="true">🎨</div>
+        <h3>Окрашивание</h3>
+        <div class="price-row"><span class="nm">Окрашивание в один тон</span><span class="pr">от 1 800 сом</span></div>
+        <div class="price-row"><span class="nm">Сложное окрашивание / балаяж</span><span class="pr">от 3 500 сом</span></div>
+        <div class="price-row"><span class="nm">Тонирование</span><span class="pr">от 1 200 сом</span></div>
+        <div class="price-row"><span class="nm">Окрашивание мужское</span><span class="pr">от 800 сом</span></div>
+      </div>
+      <div class="svc-card">
+        <div class="ic" aria-hidden="true">💆‍♀️</div>
+        <h3>Уход и стайлинг</h3>
+        <div class="price-row"><span class="nm">Укладка</span><span class="pr">от 600 сом</span></div>
+        <div class="price-row"><span class="nm">Кератиновое выпрямление</span><span class="pr">от 2 800 сом</span></div>
+        <div class="price-row"><span class="nm">Уходовые процедуры</span><span class="pr">от 700 сом</span></div>
+        <div class="price-row"><span class="nm">Праздничная причёска</span><span class="pr">от 1 500 сом</span></div>
+      </div>
+      <div class="svc-card">
+        <div class="ic" aria-hidden="true">🧔</div>
+        <h3>Барбер</h3>
+        <div class="price-row"><span class="nm">Моделирование бороды</span><span class="pr">от 400 сом</span></div>
+        <div class="price-row"><span class="nm">Стрижка + борода</span><span class="pr">от 700 сом</span></div>
+        <div class="price-row"><span class="nm">Камуфляж седины</span><span class="pr">от 600 сом</span></div>
+        <div class="price-row"><span class="nm">Королевское бритьё</span><span class="pr">от 500 сом</span></div>
+      </div>
+      <div class="svc-card">
+        <div class="ic" aria-hidden="true">💅</div>
+        <h3>Ногтевой сервис</h3>
+        <div class="price-row"><span class="nm">Маникюр</span><span class="pr">от 500 сом</span></div>
+        <div class="price-row"><span class="nm">Покрытие гель-лак</span><span class="pr">от 500 сом</span></div>
+        <div class="price-row"><span class="nm">Педикюр</span><span class="pr">от 800 сом</span></div>
+        <div class="price-row"><span class="nm">Дизайн (за ноготь)</span><span class="pr">от 30 сом</span></div>
+      </div>
+      <div class="svc-card">
+        <div class="ic" aria-hidden="true">🎁</div>
+        <h3>Пакеты и абонементы</h3>
+        <div class="price-row"><span class="nm">Стрижка + укладка</span><span class="pr">от 900 сом</span></div>
+        <div class="price-row"><span class="nm">Образ «под ключ»</span><span class="pr">от 2 800 сом</span></div>
+        <div class="price-row"><span class="nm">Абонемент на месяц</span><span class="pr">−15%</span></div>
+        <div class="price-row"><span class="nm">Подарочный сертификат</span><span class="pr">любая сумма</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT + MASTERS -->
+<section id="masters" class="masters">
+  <div class="wrap">
+    <div class="about-text">
+      <div>
+        <span class="eyebrow">Почему «Альфа»</span>
+        <h2 class="sec-title">Салон, после которого не ищут другой</h2>
+        <p>«Альфа» — салон полного цикла: женский зал, барбер и ногтевой сервис под одной крышей. Стрижка, цвет и маникюр — за один визит, без поездок по трём адресам.</p>
+        <p>Колорист сначала обсуждает с вами результат на примерах и оценивает волосы — и только потом смешивает краску. А ароматный кофе и тёплая атмосфера — уже включены.</p>
+      </div>
+      <div class="about-visual">
+        <h3>Почему гости выбирают нас</h3>
+        <div class="feat"><span class="ck" aria-hidden="true">✓</span> Цена известна до ножниц — точная стоимость перед началом</div>
+        <div class="feat"><span class="ck" aria-hidden="true">✓</span> Цвет, который не придётся перекрашивать</div>
+        <div class="feat"><span class="ck" aria-hidden="true">✓</span> Всё в одном месте: стрижка, цвет, маникюр, борода</div>
+        <div class="feat"><span class="ck" aria-hidden="true">✓</span> Запись в WhatsApp без звонков — подтверждение за 15 минут</div>
+        <div class="feat"><span class="ck" aria-hidden="true">✓</span> Абонемент −15% и бонусы постоянным гостям</div>
+      </div>
+    </div>
+    <div class="center">
+      <span class="eyebrow">Команда</span>
+      <h2 class="sec-title">Выберите своего мастера</h2>
+      <p class="sec-sub">Запишитесь к конкретному мастеру — или напишите нам, подберём под вашу задачу.</p>
+    </div>
+    <div class="m-grid">
+      <div class="m-card">
+        <div class="m-photo"><div class="m-ava" aria-hidden="true">👩‍🦰</div></div>
+        <h3>Анна Морозова</h3>
+        <div class="role">Топ-стилист · колорист</div>
+        <div class="exp">Стаж 12 лет · сложное окрашивание</div>
+      </div>
+      <div class="m-card">
+        <div class="m-photo"><div class="m-ava" aria-hidden="true">🧔</div></div>
+        <h3>Игорь Лебедев</h3>
+        <div class="role">Барбер</div>
+        <div class="exp">Стаж 8 лет · мужские стрижки, борода</div>
+      </div>
+      <div class="m-card">
+        <div class="m-photo"><div class="m-ava" aria-hidden="true">👱‍♀️</div></div>
+        <h3>Дарья Кравцова</h3>
+        <div class="role">Стилист-парикмахер</div>
+        <div class="exp">Стаж 6 лет · стрижки, укладки, уход</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Отзывы гостей</span>
+      <h2 class="sec-title">Нам доверяют не за рекламу</h2>
+      <p class="sec-sub">Примеры отзывов (для демо). На живом сайте здесь будут реальные отзывы с 2ГИС/Google со ссылкой на все.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card">
+        <div class="rev-stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+        <div class="rev-text">«Пришла „просто подровнять“, а Анна предложила форму под моё лицо — теперь укладываюсь за 5 минут сама. Цена — как сказали при записи, ни сомом больше.»</div>
+        <div class="rev-author"><div class="rev-ava">А</div><div><div class="rev-name">Айгерим Т.</div><div class="rev-meta">женская стрижка</div></div></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+        <div class="rev-text">«Записался в WhatsApp в обед — вечером уже подстригся. Игорь за 40 минут сделал стрижку и бороду, ушёл ровно к встрече. Хожу раз в три недели.»</div>
+        <div class="rev-author"><div class="rev-ava">Д</div><div><div class="rev-name">Данияр К.</div><div class="rev-meta">стрижка + борода</div></div></div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+        <div class="rev-text">«Боялась балаяжа после неудачного опыта в другом салоне. Мне сначала показали примеры на похожих волосах, объяснили, что получится. Три месяца — цвет как в первый день.»</div>
+        <div class="rev-author"><div class="rev-ava">М</div><div><div class="rev-name">Мээрим А.</div><div class="rev-meta">балаяж</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="booking">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Запись</span>
+      <h2 class="sec-title">Запишитесь сейчас — займёт 30 секунд</h2>
+      <p class="sec-sub">Напишите в WhatsApp или оставьте заявку — подтвердим время в течение 15 минут в рабочие часы.</p>
+    </div>
+    <div class="book-grid">
+      <form class="book-form" id="bookForm" novalidate>
+        <div class="field">
+          <label for="name">Ваше имя</label>
+          <input type="text" id="name" name="name" placeholder="Как к вам обращаться?" maxlength="60" required>
+        </div>
+        <div class="field">
+          <label for="phone">Телефон (WhatsApp)</label>
+          <input type="tel" id="phone" name="phone" placeholder="+996 ___ ___ ___" maxlength="20" required>
+          <div class="hint">Не звоним без надобности — подтвердим запись сообщением</div>
+        </div>
+        <div class="field">
+          <label for="service">Услуга</label>
+          <select id="service" name="service">
+            <option value="" disabled selected>Что будем делать?</option>
+            <option>Женская стрижка</option>
+            <option>Мужская стрижка</option>
+            <option>Окрашивание</option>
+            <option>Укладка / стайлинг</option>
+            <option>Барбер · борода</option>
+            <option>Маникюр / педикюр</option>
+            <option>Другое</option>
+          </select>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="date">Дата</label>
+            <input type="date" id="date" name="date">
+          </div>
+          <div class="field">
+            <label for="time">Время</label>
+            <input type="time" id="time" name="time" min="09:00" max="21:00">
+          </div>
+        </div>
+        <div class="field">
+          <label for="master">Мастер (необязательно)</label>
+          <select id="master" name="master">
+            <option>Любой свободный</option>
+            <option>Анна Морозова</option>
+            <option>Игорь Лебедев</option>
+            <option>Дарья Кравцова</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="comment">Комментарий (необязательно)</label>
+          <textarea id="comment" name="comment" rows="2" maxlength="500" placeholder="Например: длинные волосы, хочу балаяж как в Instagram"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Записаться — ответим за 15 минут</button>
+        <div class="form-msg" id="formMsg" role="status"></div>
+      </form>
+      <div class="book-info">
+        <div class="why"><div class="ic" aria-hidden="true">⚡</div><div><h4>Быстро</h4><p>Подтверждение записи в течение 15 минут в рабочее время.</p></div></div>
+        <div class="why"><div class="ic" aria-hidden="true">🔁</div><div><h4>Гибко</h4><p>Можно перенести или отменить запись без проблем — просто сообщите заранее.</p></div></div>
+        <div class="why"><div class="ic" aria-hidden="true">💳</div><div><h4>Оплата на месте</h4><p>Наличные, перевод через MBANK или карта Элкарт — после услуги.</p></div></div>
+        <div class="why"><div class="ic" aria-hidden="true">🎁</div><div><h4>Бонусы</h4><p>Каждый 5-й визит — скидка. Дарим сертификаты и сюрпризы на день рождения.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT + FAQ -->
+<section id="pay">
+  <div class="wrap">
+    <div class="pay-card">
+      <div class="pay-left">
+        <span class="eyebrow">Оплата и вопросы</span>
+        <h2>Рассчитаетесь после услуги — как вам удобно</h2>
+        <p>Наличные, перевод по QR в приложении MBANK или карта Элкарт. Предоплата не нужна — платите, когда результат уже в зеркале.</p>
+        <ul class="pay-steps">
+          <li><span class="n">1</span><div><strong>Сколько по времени?</strong> Стрижка — 40–60 минут, окрашивание — 2–4 часа. Точное время скажем при записи.</div></li>
+          <li><span class="n">2</span><div><strong>А если результат не понравится?</strong> Скажите мастеру сразу — поправим бесплатно в тот же визит.</div></li>
+          <li><span class="n">3</span><div><strong>Как добраться?</strong> Чуй, 154 — центр города, остановка рядом. Заходите по записи — ждать не придётся.</div></li>
+        </ul>
+      </div>
+      <div class="pay-right">
+        <div class="qr-box"><div id="qrcode"></div></div>
+        <div class="amt">Запись в WhatsApp</div>
+        <div class="note">Наведите камеру — и вы уже пишете нам</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section id="contacts" class="contacts">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Контакты</span>
+      <h2 class="sec-title">Как нас найти</h2>
+      <p class="sec-sub">Ежедневно 9:00–21:00. Заходите без звонка — но по записи ждать не придётся.</p>
+    </div>
+    <div class="cont-grid">
+      <div class="cont-info">
+        <div class="cont-item"><div class="ic" aria-hidden="true">📍</div><div><div class="lbl">Адрес</div><div class="val">г. Бишкек, ул. Чуй, 154</div></div></div>
+        <div class="cont-item"><div class="ic" aria-hidden="true">📞</div><div><div class="lbl">Телефон</div><div class="val"><a href="tel:+996700123456">+996 (700) 123-456</a></div></div></div>
+        <div class="cont-item"><div class="ic" aria-hidden="true">🕘</div><div><div class="lbl">Часы работы</div><div class="val">Ежедневно 9:00 – 21:00</div></div></div>
+        <div class="cont-item"><div class="ic" aria-hidden="true">✉️</div><div><div class="lbl">Почта</div><div class="val"><a href="mailto:hello@alfa.kg">hello@alfa.kg</a></div></div></div>
+        <div class="cont-item" style="margin-bottom:6px"><div class="ic" aria-hidden="true">🌐</div><div><div class="lbl">Мы в соцсетях</div>
+          <div class="socials">
+            <a href="#" title="Telegram — акции и свободные окна" aria-label="Telegram">✈️</a>
+            <a href="#" title="Instagram — наши работы" aria-label="Instagram">📷</a>
+            <a href="https://wa.me/996700123456" target="_blank" rel="noopener" title="WhatsApp — записаться" aria-label="WhatsApp">💬</a>
+          </div>
+        </div></div>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=74.585%2C42.868%2C74.605%2C42.882&amp;layer=mapnik&amp;marker=42.875%2C74.595" title="Карта — парикмахерская Альфа, Бишкек" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <a href="#" class="brand"><span class="dot"></span>Альфа</a>
+    <div class="copy">© 2026 Парикмахерская «Альфа». Все права защищены.</div>
+    <a href="#booking" class="btn btn-primary">Записаться</a>
+  </div>
+</footer>
+
+<a href="https://wa.me/996700123456?text=Здравствуйте!%20Хочу%20записаться%20в%20«Альфа».%20Услуга:%20___,%20удобный%20день:%20___" class="fab fab-wa" target="_blank" rel="noopener" aria-label="Записаться в WhatsApp" title="Записаться в WhatsApp">💬</a>
+<a href="tel:+996700123456" class="fab fab-call" aria-label="Позвонить" title="Позвонить">📞</a>
+<button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+<script>
+// Бургер-меню
+const burger=document.getElementById('burger'),navLinks=document.getElementById('navLinks');
+burger.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+// Форма записи.
+// TG_ENDPOINT — адрес serverless-функции, которая шлёт заявку владельцу в Telegram
+// (токен бота живёт в переменных окружения функции, НЕ здесь).
+// Пока endpoint пуст, форма открывает WhatsApp с готовым текстом заявки — сайт рабочий с первого дня.
+const TG_ENDPOINT='';
+const WA_PHONE='996700123456';
+// ДЕМО-РЕЖИМ КОНТАКТОВ: номер и почта вымышленные, наружу ничего не ведёт.
+// При запуске с реальными контактами поставить false — все кнопки оживут.
+const DEMO_CONTACTS=true;
+const form=document.getElementById('bookForm'),msg=document.getElementById('formMsg');
+function showMsg(ok,text){
+  msg.style.display='block';
+  msg.style.background=ok?'#e9f9ee':'#fdecec';
+  msg.style.color=ok?'#1f7a44':'#c0392b';
+  msg.textContent=text;
+}
+// Значения селектов сверяем с этими списками: подмена option через DevTools в заявку не попадёт
+const SERVICES=['Женская стрижка','Мужская стрижка','Окрашивание','Укладка / стайлинг','Барбер · борода','Маникюр / педикюр','Другое'];
+const MASTERS=['Любой свободный','Анна Морозова','Игорь Лебедев','Дарья Кравцова'];
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const name=document.getElementById('name').value.trim().replace(/\s+/g,' '),
+        phone=document.getElementById('phone').value.trim();
+  if(!name||!phone){
+    showMsg(false,'Укажите имя и телефон — иначе мы не сможем подтвердить запись.');return;
+  }
+  if(name.length>60||phone.length>20||document.getElementById('comment').value.length>500){
+    showMsg(false,'Слишком длинный текст в одном из полей — сократите, пожалуйста.');return;
+  }
+  // Номер КР: +996 / 996 / 0 и дальше 9 цифр; пробелы, дефисы и скобки допустимы
+  if(!/^(\+?996|0)\d{9}$/.test(phone.replace(/[\s\-()]/g,''))){
+    showMsg(false,'Проверьте телефон — нужен номер в формате +996 XXX XXX XXX или 0XXX XXX XXX.');return;
+  }
+  const dateVal=document.getElementById('date').value,
+        timeVal=document.getElementById('time').value;
+  if(timeVal&&!dateVal){
+    showMsg(false,'Вы выбрали время — укажите и дату, чтобы записать вас на нужный день.');return;
+  }
+  if(dateVal){
+    const today=new Date().toISOString().split('T')[0];
+    const horizon=new Date();horizon.setMonth(horizon.getMonth()+6);
+    if(dateVal<today){showMsg(false,'Эта дата уже прошла — выберите сегодняшний или будущий день.');return;}
+    if(dateVal>horizon.toISOString().split('T')[0]){showMsg(false,'Запись открыта на полгода вперёд — выберите дату поближе.');return;}
+  }
+  if(timeVal&&(timeVal<'09:00'||timeVal>'21:00')){
+    showMsg(false,'Салон работает с 9:00 до 21:00 — выберите время в этом диапазоне.');return;
+  }
+  const serviceVal=document.getElementById('service').value,
+        masterVal=document.getElementById('master').value;
+  const data={
+    name, phone,
+    service:SERVICES.includes(serviceVal)?serviceVal:'',
+    date:dateVal,
+    time:timeVal,
+    master:MASTERS.includes(masterVal)?masterVal:'Любой свободный',
+    comment:document.getElementById('comment').value.trim()
+  };
+  if(TG_ENDPOINT){
+    try{
+      const r=await fetch(TG_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+      if(!r.ok)throw new Error(r.status);
+      showMsg(true,'✓ '+name+', заявка у администратора! Напишем вам в WhatsApp в течение 15 минут (с 9:00 до 21:00), чтобы подтвердить время.');
+      form.reset();
+    }catch(err){
+      showMsg(false,'Не получилось отправить — интернет шалит. Напишите нам напрямую в WhatsApp: +996 700 123-456.');
+    }
+  }else if(DEMO_CONTACTS){
+    showMsg(true,'✓ '+name+', заявка проверена и готова! Это демо — в рабочей версии она откроется в WhatsApp салона одним тапом.');
+  }else{
+    const lines=['Здравствуйте! Хочу записаться в «Альфа».','Имя: '+name,'Телефон: '+phone];
+    if(data.service)lines.push('Услуга: '+data.service);
+    if(data.date)lines.push('Дата: '+data.date+(data.time?' '+data.time:''));
+    if(data.master&&data.master!=='Любой свободный')lines.push('Мастер: '+data.master);
+    if(data.comment)lines.push('Комментарий: '+data.comment);
+    window.open('https://wa.me/'+WA_PHONE+'?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+    showMsg(true,'✓ '+name+', открыли WhatsApp с готовой заявкой — просто нажмите «Отправить» в чате.');
+  }
+});
+
+// Дата: минимум сегодня, максимум полгода вперёд (тот же горизонт, что в проверке при отправке)
+const d=document.getElementById('date');
+if(d){
+  d.min=new Date().toISOString().split('T')[0];
+  const dm=new Date();dm.setMonth(dm.getMonth()+6);
+  d.max=dm.toISOString().split('T')[0];
+}
+
+// Кнопка наверх
+const toTop=document.getElementById('toTop');
+window.addEventListener('scroll',()=>{toTop.classList.toggle('show',window.scrollY>500);});
+toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+// QR-код ведёт на запись в WhatsApp: навёл камеру — уже пишешь салону
+window.addEventListener('load',()=>{
+  // qrcodejs неверно считает длину многобайтных символов — кириллицу упаковываем в UTF-8-байты сами
+  const payload=DEMO_CONTACTS
+    ?unescape(encodeURIComponent('ДЕМО: сайт парикмахерской «Альфа». QR заработает после запуска.'))
+    :'https://wa.me/996700123456?text='+encodeURIComponent('Здравствуйте! Хочу записаться в «Альфа». Услуга: ___, удобный день: ___');
+  try{
+    const qEl=document.getElementById('qrcode');
+    new QRCode(qEl,{
+      text:payload,width:200,height:200,
+      colorDark:'#3a2b22',colorLight:'#ffffff',
+      correctLevel:QRCode.CorrectLevel.M
+    });
+    qEl.querySelectorAll('img').forEach(i=>{i.alt='QR-код: запись в WhatsApp парикмахерской «Альфа»';});
+    qEl.querySelectorAll('canvas').forEach(c=>c.setAttribute('aria-hidden','true'));
+    qEl.title='QR-код';
+  }catch(e){
+    document.getElementById('qrcode').textContent='QR временно недоступен — напишите нам в WhatsApp: +996 700 123-456.';
+  }
+});
+
+// Демо-режим: перехват всех наружных контактов (звонки, WhatsApp, почта)
+if(DEMO_CONTACTS){
+  const toast=document.createElement('div');
+  toast.className='demo-toast';toast.setAttribute('role','status');
+  document.body.appendChild(toast);
+  let tt;
+  const demoToast=msg=>{toast.textContent=msg;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2600);};
+  document.querySelectorAll('a[href^="tel:"],a[href^="mailto:"],a[href*="wa.me"]').forEach(a=>{
+    a.addEventListener('click',e=>{e.preventDefault();demoToast('Демо-режим: контакты условные. Кнопка заработает после запуска сайта.');});
+  });
+}
+</script>
+</body>
+</html>
